@@ -1,4 +1,6 @@
 # Whale Detection Project
+![Olin Mobile Lab set up at Olin soccer field](https://github.com/olinrobotics/whale_detection/blob/master/IMG_3708.JPG)
+
 Olin College, in summer of 2017, provided hardware support to [SSCI](http://www.ssci.com/) for their Whale Detection contract. The contract, which was in it's Phase 1 stage, had the goal of detecting whales well in advance of container ships using a combination of radar and thermal imagery. As a proof of concept, Olin research students working for the robotics lab over the summer designed, constructed, and ran several experiments to determine the feasibility of the task and gather data for SSCI to further process.
 ### Research Crew
 - Professor David Barrett
