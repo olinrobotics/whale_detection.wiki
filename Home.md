@@ -8,7 +8,7 @@ Olin College, in summer of 2017, provided hardware support to [SSCI](http://www.
 - Professor David Barrett
 - Research Engineer [Christina Segar](https://github.com/csegar)
 - Research Engineer [Connor Novak](https://github.com/ConnorNovak)
-- Research Engineer [Karl Moser](https://github.com/cmoser96)
+- Research Engineer [Carl Moser](https://github.com/cmoser96)
 - Research Engineer Robert Barlow
 - Research Engineer [Sophia Nielsen](https://github.com/snielsen221b)
 
@@ -21,4 +21,4 @@ Set up radar and thermal imagery overlooking a wide expanse of seawater on Buzza
 ### Results:
 Experiment 1, after two days and some technical difficulties, was a success. Experiment 2, after a failed attempt on Monday June 12th, was successful on Wednesday June 14th.
 
-*This page last edited by Connor Novak on 06/16/17.*
+*This page last edited by Carl Moser on 06/28/17.*
