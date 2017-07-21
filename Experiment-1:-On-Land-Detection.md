@@ -1,7 +1,8 @@
+<img src="https://github.com/olinrobotics/whale_detection/blob/master/images/caravan.JPG"> <br/>
 ## Overview
-The first experiments were run on land with the intention of proving that the sensor suite consisting of a radar tower and a thermal camera could collect data differentiating a hot air plume and a radar-reflecting moving object.
+The first experiments were run on land with the intention of proving that the sensor suite consisting of a radar tower and a thermal camera could collect data differentiating a hot air plume and a radar-reflecting moving object. The experiments were successful in proving that the equipment could display the necessary distinction and the project moved on to the second experiment.
 
-
+<img src="https://github.com/olinrobotics/whale_detection/blob/master/images/radarsetup.JPG"> <br/>
 ## Experiment 1A
 
 ### Setup
@@ -10,7 +11,7 @@ In order to run the experiment, the Olin Robotics Mobile Lab was towed out to a 
 ### Results
 The first experiment produced limited results; the thermal camera was easily able to pick up the tractor and the butane torch. The tractor and trailer blended into the trees when viewed on radar, however, prompting the second experiment. 
 
-
+<img src="https://github.com/olinrobotics/whale_detection/blob/master/images/experiment_1B.JPG"> <br/>
 ## Experiment 1B 
 
 ### Setup
